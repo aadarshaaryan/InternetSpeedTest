@@ -1,0 +1,39 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cont{
+    background-color: rgb(227, 248, 224);
+    padding: 70px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+    box-shadow: 0 0 30px #b2b2b2;
+}
+
+#download{
+    font: 2.5em sans-serif;
+    color: aqua;
+    -webkit-text-stroke-color: blue;
+    -webkit-text-stroke-width: 0.5px;
+}
+
+button{
+    background: linear-gradient(to right, rgb(98, 98, 255), rgb(0, 0, 255), rgb(0, 0, 128));
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    color: white;margin-top: 26px;
+}
+
+#status{
+    color: rgb(77, 128, 1);
+}
+
+#quality{
+    font-weight: 600;
+}
